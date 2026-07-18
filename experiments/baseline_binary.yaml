@@ -1,0 +1,12 @@
+task: binary_classification
+label_column: binary_label
+model_types:
+  - logistic_regression
+  - decision_tree
+  - random_forest
+  - xgboost
+metrics:
+  - f1
+  - precision
+  - recall
+  - roc_auc
